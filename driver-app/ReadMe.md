@@ -1,0 +1,2 @@
+Topic: cab-location     TopicId: 3i7VipXOSlSy8sQJIflpFQ PartitionCount: 1       ReplicationFactor: 1    Configs: min.insync.replicas=1,segment.bytes=1073741824
+Topic: cab-location     Partition: 0    Leader: 1       Replicas: 1     Isr: 1  Elr:    LastKnownElr:
